@@ -7,6 +7,17 @@
     <language>zh-CN</language>
     <atom:link href="https://www.040426.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>多留一份 —— 2026 年终总结</title>
+      <link>https://www.040426.xyz/posts/HZjV1</link>
+      <guid isPermaLink="true">https://www.040426.xyz/posts/HZjV1</guid>
+      <pubDate>Thu, 31 Dec 2026 16:08:00 +0000</pubDate>
+      <description>文章回顾作者2026年本科毕业、赴城大读研的一年：在毕业设计、求职、课程学习与技术开发中逐步建立掌控生活的能力；也经历关系中的失落、独居适应和服务商故障带来的焦虑，并通过写作、音乐、备份与创作整理情绪。作者最终形成务实态度：主动改进问题，珍惜重要的人与事，学会放下等待，把当下过好。</description>
+      <category>碎笔</category>
+      <category>情感电台</category>
+      <category>胡思乱想</category>
+      <category>随笔</category>
+    </item>
+    <item>
       <title>CS 5489 Lecture12: 深度生成模型与对抗鲁棒性全景精要：从极小极大博弈、扩散物理过程到视觉Transformer与对抗攻防</title>
       <link>https://www.040426.xyz/posts/eVY6F</link>
       <guid isPermaLink="true">https://www.040426.xyz/posts/eVY6F</guid>
@@ -265,20 +276,6 @@
       <category>大学</category>
       <category>课程笔记</category>
       <category>CS5489</category>
-      <category>CityU</category>
-      <category>学术</category>
-      <category>笔记</category>
-    </item>
-    <item>
-      <title>CS 5491 Lecture7: 从确定性搜索到随机决策：马尔可夫决策过程（MDP）与动态规划算法</title>
-      <link>https://www.040426.xyz/posts/VMSXp</link>
-      <guid isPermaLink="true">https://www.040426.xyz/posts/VMSXp</guid>
-      <pubDate>Thu, 29 Oct 2026 12:59:25 +0000</pubDate>
-      <description>本文深入探讨了经典人工智能中的马尔可夫决策过程（MDP）理论，阐述了从确定性搜索到随机序贯决策的演进，以及如何通过闭环状态反馈控制应对环境的不确定性。文章详细介绍了MDP的五元组形式化定义，包括状态集合、动作集合、状态转移概率函数、回报函数和折现因子。重点分析了马尔可夫性（Markov Property）的力学本质和状态完备性，并通过网格世界模型具体说明了随机运动动力学、刚性边界条件和单步存活回报等概念。随后，文章推导了贝尔曼期望方程和贝尔曼最优方程，并详细解释了价值迭代和策略迭代两种经典动态规划算法。此外，文章还探讨了策略、回报、折现回报机制、状态价值函数和动作价值函数等概念，并给出了贝尔曼最优原理和贝尔曼算子的无穷范数压缩性质证明。最后，文章对比了价值迭代和策略迭代算法的优缺点，并分析了算法在稀疏转移模型下的时间复杂度。</description>
-      <category>CityU</category>
-      <category>大学</category>
-      <category>课程笔记</category>
-      <category>CS5491</category>
       <category>CityU</category>
       <category>学术</category>
       <category>笔记</category>
